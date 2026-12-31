@@ -1,0 +1,31 @@
+CHEN WEI
+chen.wei@example.com | 07700 900003 | Northampton
+(This CV is made up for teaching. The person does not exist.)
+
+PROFILE
+Second-year international student in Artificial Intelligence and Data Science with strong mathematics and an interest in computer vision. Seeking a summer internship or placement in machine learning. Studying in the UK on a student visa.
+
+EDUCATION
+BSc (Hons) Artificial Intelligence and Data Science, University of Northampton, 2025 to 2029 (with placement year)
+First-year average: 74%. Relevant modules: Machine Learning, Linear Algebra, Programming in Python.
+International Foundation Year (Computing), 2024 to 2025, Merit
+High school diploma, 2024
+
+PROJECTS
+Handwritten digit recogniser (individual coursework, 2026)
+- Trained a convolutional neural network in PyTorch and reached 98.6% accuracy on the test set.
+- Tested it on my own handwriting and wrote about why accuracy fell.
+
+Campus recycling app (hackathon, team of 3, 2026)
+- Built an image classifier that sorts photos of waste into four types. Won second place.
+
+EXPERIENCE
+Volunteer tutor, Saturday mathematics club for children, 2025 to present
+Student representative for my course, 2026 to present
+
+SKILLS
+Python (PyTorch, NumPy, OpenCV), mathematics, Git, Linux
+Languages: Mandarin (native), English (IELTS 7.0)
+
+NOTE
+No UK work experience yet. Unsure how visa rules affect a placement year.

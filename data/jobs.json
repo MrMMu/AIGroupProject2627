@@ -1,0 +1,411 @@
+[
+  {
+    "id": "J001",
+    "title": "Data Analyst Placement (12 months)",
+    "employer": "Nene Valley Analytics",
+    "location": "Northampton",
+    "type": "placement",
+    "salary": "£26,500 a year",
+    "hours": "full-time",
+    "closing_date": "2027-03-12",
+    "skills": [
+      "Python",
+      "SQL",
+      "Excel",
+      "data visualisation"
+    ],
+    "description": "Join our insight team for a year in industry. You will clean and analyse customer data, build dashboards and present findings to non-technical colleagues. We want curiosity and clear communication more than long experience. Second-year students on any computing or data degree can apply."
+  },
+  {
+    "id": "J002",
+    "title": "Machine Learning Placement",
+    "employer": "Kestrel Robotics",
+    "location": "Milton Keynes",
+    "type": "placement",
+    "salary": "£28,000 a year",
+    "hours": "full-time",
+    "closing_date": "2027-02-26",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "computer vision",
+      "Git"
+    ],
+    "description": "A twelve-month placement in our perception team, working on models that help warehouse robots recognise parcels. You will label data, train and evaluate models and write up results. You need solid Python and some experience of training a neural network, for example in a module project."
+  },
+  {
+    "id": "J003",
+    "title": "Junior Software Developer",
+    "employer": "Upton Software Works",
+    "location": "Northampton",
+    "type": "graduate",
+    "salary": "£30,000 a year",
+    "hours": "full-time",
+    "closing_date": "2027-04-30",
+    "skills": [
+      "JavaScript",
+      "React",
+      "Python",
+      "testing"
+    ],
+    "description": "A graduate role in a small product team building booking software for local councils. You will write front-end and back-end code, review other people's work and talk to customers. We care about readable code and willingness to learn. Hybrid working, three days in the office."
+  },
+  {
+    "id": "J004",
+    "title": "Graduate Data Scientist",
+    "employer": "Ise Valley Mutual",
+    "location": "Leicester",
+    "type": "graduate",
+    "salary": "£34,000 a year",
+    "hours": "full-time",
+    "closing_date": "2027-03-31",
+    "skills": [
+      "Python",
+      "statistics",
+      "machine learning",
+      "SQL",
+      "communication"
+    ],
+    "description": "A two-year graduate scheme rotating through credit risk, fraud and customer analytics. You will build and explain predictive models in a regulated setting, so being able to justify a model matters as much as building it. A 2:1 or above in a numerate subject is expected."
+  },
+  {
+    "id": "J005",
+    "title": "AI Engineer Summer Internship",
+    "employer": "Delapre Health Tech",
+    "location": "Northampton",
+    "type": "internship",
+    "salary": "£14.00 an hour",
+    "hours": "full-time, 10 weeks",
+    "closing_date": "2027-03-19",
+    "skills": [
+      "Python",
+      "large language models",
+      "APIs",
+      "evaluation"
+    ],
+    "description": "Ten weeks over the summer helping us test whether a language model can draft clinic letters safely. You will write test cases, measure how often the model gets things wrong and report what you find. Experience of calling a model from code is needed. You must be comfortable saying when something does not work."
+  },
+  {
+    "id": "J006",
+    "title": "IT Support Assistant (part-time)",
+    "employer": "Brackmills Logistics Group",
+    "location": "Northampton",
+    "type": "part-time",
+    "salary": "£13.75 an hour",
+    "hours": "12 hours a week",
+    "closing_date": "2027-02-19",
+    "skills": [
+      "customer service",
+      "Windows",
+      "troubleshooting"
+    ],
+    "description": "Evening and weekend shifts on our service desk, fitting around your studies. You will reset passwords, set up laptops and log faults. No experience needed: we train you. Good for a first technical job on your CV."
+  },
+  {
+    "id": "J007",
+    "title": "Business Intelligence Placement",
+    "employer": "Harborough Retail Group",
+    "location": "Market Harborough",
+    "type": "placement",
+    "salary": "£26,000 a year",
+    "hours": "full-time",
+    "closing_date": "2027-03-05",
+    "skills": [
+      "SQL",
+      "Power BI",
+      "Excel",
+      "communication"
+    ],
+    "description": "Spend a year turning sales and stock data into reports that store managers actually use. You will write SQL, build Power BI reports and visit stores to find out what people need. Strong spreadsheet skills and a friendly manner matter most."
+  },
+  {
+    "id": "J008",
+    "title": "Data Engineering Placement",
+    "employer": "Grand Union Freight",
+    "location": "Daventry",
+    "type": "placement",
+    "salary": "£27,000 a year",
+    "hours": "full-time",
+    "closing_date": "2027-02-28",
+    "skills": [
+      "Python",
+      "SQL",
+      "cloud",
+      "data pipelines"
+    ],
+    "description": "Help build the pipelines that move tracking data from lorries to dashboards. You will write and test Python jobs, learn a cloud platform and be on a support rota in working hours. Driving licence helpful as the site is not on a bus route."
+  },
+  {
+    "id": "J009",
+    "title": "Graduate Software Engineer (AI products)",
+    "employer": "Tove Systems",
+    "location": "Milton Keynes",
+    "type": "graduate",
+    "salary": "£36,000 a year",
+    "hours": "full-time",
+    "closing_date": "2027-05-14",
+    "skills": [
+      "Python",
+      "TypeScript",
+      "large language models",
+      "testing",
+      "Git"
+    ],
+    "description": "Join a team building AI assistants for housing associations. You will design prompts and tools, write the code around them and measure whether they help tenants. We look for evidence that you have built something end to end and tested it with real people."
+  },
+  {
+    "id": "J010",
+    "title": "Research Assistant in Natural Language Processing (part-time)",
+    "employer": "University research group",
+    "location": "Northampton",
+    "type": "part-time",
+    "salary": "£14.50 an hour",
+    "hours": "8 hours a week",
+    "closing_date": "2027-02-12",
+    "skills": [
+      "Python",
+      "natural language processing",
+      "data annotation",
+      "writing"
+    ],
+    "description": "Support a funded project on how students use AI writing tools. You will annotate text, run experiments and help write up results. Suits a second- or third-year student thinking about postgraduate study. Hours are flexible."
+  },
+  {
+    "id": "J011",
+    "title": "Cyber Security Analyst Placement",
+    "employer": "Rockingham Insurance",
+    "location": "Kettering",
+    "type": "placement",
+    "salary": "£26,500 a year",
+    "hours": "full-time",
+    "closing_date": "2027-03-26",
+    "skills": [
+      "networking",
+      "Python",
+      "attention to detail",
+      "report writing"
+    ],
+    "description": "A year in our security operations team. You will watch alerts, investigate anything unusual and write short incident reports. We teach the tools; you bring care and persistence. Security clearance checks apply."
+  },
+  {
+    "id": "J012",
+    "title": "Junior Web Developer",
+    "employer": "Guildhall Digital",
+    "location": "Northampton",
+    "type": "graduate",
+    "salary": "£29,000 a year",
+    "hours": "full-time",
+    "closing_date": "2027-04-16",
+    "skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "accessibility"
+    ],
+    "description": "Build and maintain websites for charities and small businesses. You will work from designs, make sure pages work for everyone including screen-reader users, and talk to clients. A portfolio of two or three things you have built counts for more than grades."
+  },
+  {
+    "id": "J013",
+    "title": "Data Science Summer Internship",
+    "employer": "Sixfields Sports Analytics",
+    "location": "Northampton",
+    "type": "internship",
+    "salary": "£14.00 an hour",
+    "hours": "full-time, 8 weeks",
+    "closing_date": "2027-04-09",
+    "skills": [
+      "Python",
+      "pandas",
+      "statistics",
+      "data visualisation"
+    ],
+    "description": "Eight weeks analysing match and fitness data for a professional sports club. You will produce weekly reports for coaches, so charts must be clear to people who do not read code. An interest in sport helps but is not required."
+  },
+  {
+    "id": "J014",
+    "title": "Student Ambassador for Computing (part-time)",
+    "employer": "University outreach team",
+    "location": "Northampton",
+    "type": "part-time",
+    "salary": "£13.75 an hour",
+    "hours": "flexible, about 5 hours a week",
+    "closing_date": "2027-02-05",
+    "skills": [
+      "presenting",
+      "teamwork",
+      "reliability"
+    ],
+    "description": "Represent computing courses at open days and school visits. You will run short coding activities and answer questions from applicants and parents. Good evidence of communication and reliability for your CV. Training provided."
+  },
+  {
+    "id": "J015",
+    "title": "Graduate Analyst (operational research)",
+    "employer": "East Midlands Water Partnership",
+    "location": "Leicester",
+    "type": "graduate",
+    "salary": "£32,500 a year",
+    "hours": "full-time",
+    "closing_date": "2027-03-20",
+    "skills": [
+      "statistics",
+      "Python or R",
+      "optimisation",
+      "communication"
+    ],
+    "description": "Use data to help plan maintenance and reduce leaks. You will build forecasting and optimisation models and explain them to engineers. A numerate degree is required. We sponsor professional qualifications."
+  },
+  {
+    "id": "J016",
+    "title": "Quality Assurance Tester Placement",
+    "employer": "Abington Games",
+    "location": "Northampton",
+    "type": "placement",
+    "salary": "£26,000 a year",
+    "hours": "full-time",
+    "closing_date": "2027-03-15",
+    "skills": [
+      "testing",
+      "attention to detail",
+      "bug reporting",
+      "Python"
+    ],
+    "description": "Test mobile games before release. You will write test plans, find and describe bugs clearly and automate repetitive checks. A good route into the games industry for someone patient and precise."
+  },
+  {
+    "id": "J017",
+    "title": "Cloud Support Associate (graduate)",
+    "employer": "Watling Cloud Services",
+    "location": "Milton Keynes",
+    "type": "graduate",
+    "salary": "£31,000 a year",
+    "hours": "full-time, shifts",
+    "closing_date": "2027-05-01",
+    "skills": [
+      "Linux",
+      "networking",
+      "cloud",
+      "customer service"
+    ],
+    "description": "Help business customers fix problems with their cloud systems. Shift work including some weekends, with a shift allowance. You will learn fast and can move into engineering roles after eighteen months."
+  },
+  {
+    "id": "J018",
+    "title": "Machine Learning Operations Placement",
+    "employer": "Ise Valley Mutual",
+    "location": "Leicester",
+    "type": "placement",
+    "salary": "£27,500 a year",
+    "hours": "full-time",
+    "closing_date": "2027-02-20",
+    "skills": [
+      "Python",
+      "Git",
+      "Docker",
+      "machine learning"
+    ],
+    "description": "Work with the team that puts models into production and keeps them running. You will write deployment scripts, monitor model performance and document what you do. Suits someone who likes engineering as much as modelling."
+  },
+  {
+    "id": "J019",
+    "title": "Digital Skills Tutor (part-time)",
+    "employer": "Northampton Community Learning",
+    "location": "Northampton",
+    "type": "part-time",
+    "salary": "£15.00 an hour",
+    "hours": "6 hours a week, evenings",
+    "closing_date": "2027-02-27",
+    "skills": [
+      "teaching",
+      "patience",
+      "Microsoft Office",
+      "communication"
+    ],
+    "description": "Teach basic computer skills to adults returning to work. You will run small group sessions and adapt to learners with very different confidence levels. Strong evidence of communication skills for technical students."
+  },
+  {
+    "id": "J020",
+    "title": "Graduate UX Researcher",
+    "employer": "Tove Systems",
+    "location": "Milton Keynes",
+    "type": "graduate",
+    "salary": "£31,500 a year",
+    "hours": "full-time",
+    "closing_date": "2027-04-23",
+    "skills": [
+      "user interviews",
+      "usability testing",
+      "analysis",
+      "communication"
+    ],
+    "description": "Find out what the people who use our AI assistants need and whether we are meeting it. You will plan and run interviews and usability tests and turn what you learn into clear recommendations. We welcome applicants from technical degrees who have done real user research in a project."
+  },
+  {
+    "id": "J021",
+    "title": "Data Analyst Apprenticeship (Level 4)",
+    "employer": "County Council Insight Unit",
+    "location": "Northampton",
+    "type": "apprenticeship",
+    "salary": "£25,000 a year",
+    "hours": "full-time",
+    "closing_date": "2027-03-08",
+    "skills": [
+      "Excel",
+      "SQL",
+      "report writing"
+    ],
+    "description": "A paid apprenticeship for someone changing career or starting out. You will study one day a week and spend four days analysing public service data. No degree needed. We value life experience and welcome mature applicants."
+  },
+  {
+    "id": "J022",
+    "title": "Computer Vision Internship",
+    "employer": "Kestrel Robotics",
+    "location": "Milton Keynes",
+    "type": "internship",
+    "salary": "£14.25 an hour",
+    "hours": "full-time, 12 weeks",
+    "closing_date": "2027-03-29",
+    "skills": [
+      "Python",
+      "OpenCV",
+      "PyTorch",
+      "mathematics"
+    ],
+    "description": "Twelve weeks improving how our robots judge distance. You will read research papers, try ideas on real data and report honestly on what worked. Linear algebra and some deep learning experience are needed."
+  },
+  {
+    "id": "J023",
+    "title": "Junior Database Administrator",
+    "employer": "Rockingham Insurance",
+    "location": "Kettering",
+    "type": "graduate",
+    "salary": "£29,500 a year",
+    "hours": "full-time",
+    "closing_date": "2027-04-02",
+    "skills": [
+      "SQL",
+      "databases",
+      "backup and recovery",
+      "attention to detail"
+    ],
+    "description": "Look after the databases the business runs on. You will tune queries, manage backups and help developers design tables. On-call one week in six after training."
+  },
+  {
+    "id": "J024",
+    "title": "AI Product Placement (human-centred design)",
+    "employer": "Delapre Health Tech",
+    "location": "Northampton",
+    "type": "placement",
+    "salary": "£26,500 a year",
+    "hours": "full-time",
+    "closing_date": "2027-03-22",
+    "skills": [
+      "user research",
+      "prototyping",
+      "Python",
+      "large language models",
+      "communication"
+    ],
+    "description": "A year working between our designers and engineers. You will interview clinic staff, prototype ideas on paper and in code, and test them with users before anything is built properly. Ideal for a student who has done a group project that combined user research with building an AI system."
+  }
+]

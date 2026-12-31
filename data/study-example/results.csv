@@ -1,0 +1,11 @@
+code,user_group,task1,task1_seconds,task2,task2_seconds,task3,task3_seconds,ease1,ease2,ease3,sus1,sus2,sus3,sus4,sus5,sus6,sus7,sus8,sus9,sus10
+P01,yes,done,95,done,140,done,180,6,6,5,4,2,4,1,4,2,4,2,4,2
+P02,yes,done,120,done,155,partly,,6,5,3,4,2,4,2,3,2,4,2,4,3
+P03,yes,done,88,done,131,done,210,7,6,5,5,1,5,1,4,2,5,1,4,2
+P04,yes,partly,,no,,no,,3,2,2,5,2,4,2,4,2,4,2,5,2
+P05,no,done,102,done,170,done,195,6,5,5,4,2,4,2,4,3,4,2,4,2
+P06,yes,done,140,partly,,no,,5,4,2,3,3,3,2,3,3,3,3,3,3
+P07,yes,done,612,done,180,done,220,3,5,5,3,3,4,2,3,2,3,3,4,3
+P08,no,done,110,done,150,partly,,6,6,3,4,2,4,1,4,2,4,2,4,2
+P09,yes,done,131,no,,done,205,5,2,5,4,3,3,2,4,3,3,3,3,3
+P10,no,done,99,done,160,done,188,6,6,6,5,1,4,2,4,1,5,1,4,2

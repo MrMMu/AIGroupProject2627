@@ -1,0 +1,10 @@
+[
+  {
+    "id": "C1",
+    "criterion": "Example: a greeting is answered in words.",
+    "question": "Hello",
+    "must_include": [],
+    "must_not_include": [],
+    "expect_tool": "none"
+  }
+]

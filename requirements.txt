@@ -1,0 +1,32 @@
+# Everything the Python side needs, for every week of the module. Install with:
+#     pip install -r requirements.txt
+# Each line allows newer versions up to, but not including, the next major
+# release, because a major release is allowed to break things mid-term.
+# If an install from this file misbehaves, install requirements-tested.txt
+# instead: the exact versions the template was tested with. See docs/SETUP.md.
+fastapi>=0.115,<1
+uvicorn[standard]>=0.30,<1
+python-multipart>=0.0.9,<1
+python-dotenv>=1.0,<2
+pypdf>=4.0,<8
+python-docx>=1.1,<2
+
+# LangChain: one way of talking to any model, prompt templates, tools (from week 2)
+langchain>=1.4.10,<2
+langchain-core>=1.7.7,<2
+langchain-openai>=1.7.4,<2
+# the library that langchain-openai uses to reach the provider (it needs 2.45 or newer)
+openai>=2.45,<4
+# LangGraph: the agent as a graph that can pause and ask (from week 5)
+langgraph>=1.2.25,<2
+# Chroma, the store that is searched by meaning, and the text splitters (week 4)
+langchain-chroma>=1.1.0,<2
+langchain-text-splitters>=1.1.3,<2
+
+# For the notebooks in the notebooks folder
+notebook>=7.0,<8
+ipykernel>=6.29,<8
+
+# For the tests in backend/tests
+pytest>=8.0,<10
+httpx>=0.27,<1

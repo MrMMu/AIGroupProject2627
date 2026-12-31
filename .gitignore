@@ -1,0 +1,62 @@
+# sound and video: a recording of a person is study data, wherever it was saved. Your page's own clips, in the two
+# frontend folders below, are uploaded. (These lines come first, so that every rule after them still holds in those folders.)
+/recordings/
+*.m4a
+*.mp3
+*.wav
+*.aac
+*.ogg
+*.opus
+*.flac
+*.amr
+*.3gp
+*.mov
+*.mp4
+*.m4v
+*.webm
+*.mkv
+*.avi
+!/frontend/public/**
+!/frontend/src/**
+
+# secrets: never commit these
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+frontend/dist/
+
+# made while the app runs. A folder called logs or notes is left out wherever it is.
+logs/
+notes/
+# logs are database files, and a log that could not be written is failed_events.jsonl:
+# these are study data, and are left out wherever they have been saved or copied to
+*.sqlite3
+*.sqlite
+failed_events.jsonl
+# the knowledge base's store (from week 4): made from data/guidance, and made again when that changes
+knowledge_store/
+# notes moved aside by scripts/demo_check.py --reset, and zips made by scripts/package_submission.py
+notes-before-*/
+csy2088-submission-*.zip
+
+# study results: one row for each participant. Only the three blank forms are uploaded.
+study/*
+!study/results-template.csv
+!study/public-template.csv
+!study/interview-template.csv
+
+# operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

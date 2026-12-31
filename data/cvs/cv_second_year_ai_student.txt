@@ -1,0 +1,30 @@
+ALEX CARTER
+alex.carter@example.com | 07700 900001 | Northampton
+(This CV is made up for teaching. The person does not exist.)
+
+PROFILE
+Second-year BSc Artificial Intelligence and Data Science student looking for a twelve-month placement in data analysis or machine learning from summer 2027.
+
+EDUCATION
+BSc (Hons) Artificial Intelligence and Data Science, University of Northampton, 2025 to 2029 (with placement year)
+First-year average: 64%. Relevant modules: Programming in Python, Databases, Statistics for Data Science, Machine Learning.
+A levels: Mathematics (B), Computer Science (B), Geography (C)
+
+PROJECTS
+House price prediction (individual coursework, 2026)
+- Cleaned a dataset of 20,000 sales and compared three regression models in Python.
+- Wrote a report explaining why the simplest model was the most useful.
+
+Library database (group of 4, 2026)
+- Designed the tables and wrote the SQL queries.
+
+EXPERIENCE
+Sales Assistant, part-time, High Street Sports, Northampton, 2024 to present
+- Serve customers and handle returns.
+- Trained two new members of staff.
+
+SKILLS
+Python (pandas, scikit-learn), SQL, Excel, Git (basic)
+
+INTERESTS
+Five-a-side football, running, building a weather station with a Raspberry Pi
