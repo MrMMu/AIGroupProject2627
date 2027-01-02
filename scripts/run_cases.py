@@ -259,6 +259,8 @@ def saved_results(path) -> dict:
         return isinstance(value, int) and not isinstance(value, bool)
 
     try:
+        if Path(path).is_dir():  # asked first, because Windows calls opening a folder "permission denied"
+            raise BadCases(f"{path} is a folder. Name the file that --save wrote.")
         saved = json.loads(Path(path).read_text(encoding="utf-8"))
         assert isinstance(saved, dict) and isinstance(saved["cases"], list) and saved["cases"]
         assert whole_number(saved["repeat"]) and saved["repeat"] >= 1
@@ -267,8 +269,6 @@ def saved_results(path) -> dict:
             assert whole_number(case["passes"]) and 0 <= case["passes"] <= saved["repeat"]
     except FileNotFoundError:
         raise BadCases(f"There are no saved results at {path}. They are made with --save.") from None
-    except IsADirectoryError:
-        raise BadCases(f"{path} is a folder. Name the file that --save wrote.") from None
     except (OSError, ValueError, KeyError, TypeError, AssertionError):  # ValueError: not JSON, or not text
         raise BadCases(
             f"{path} does not hold results saved by this script, or it has been changed by hand. "

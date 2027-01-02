@@ -7,7 +7,6 @@ import base64
 import json
 import os
 import shutil
-import stat
 import subprocess
 import sys
 import threading
@@ -62,13 +61,15 @@ def test_notes_left_from_earlier_use_are_a_problem_and_reset_moves_them_without_
 
 
 def test_notes_that_cannot_be_moved_are_left_where_they_are_with_a_plain_message(tmp_path, monkeypatch, capsys):
-    # The notes folder is read-only: nothing can be taken out of it.
+    # The system refuses to move anything out of the notes folder: it is read-only, or a file in it is open in another program.
     notes = tmp_path / "notes"
     put(notes / "notes.txt", "ring the careers service")
-    notes.chmod(stat.S_IRUSR | stat.S_IXUSR)
-    try:
-        if os.access(notes, os.W_OK):
-            pytest.skip("this account can write to a read-only folder, so the case cannot be made here")
+
+    def refused(*_):
+        raise PermissionError("the system said no")
+
+    with monkeypatch.context() as system:
+        system.setattr(demo_check.os, "rename", refused)
         with pytest.raises(demo_check.CannotReset) as caught:
             demo_check.reset_notes(notes, now=datetime(2027, 4, 19, 9, 30, 5))
         assert "could not be moved" in str(caught.value) and "Nothing was deleted" in str(caught.value)
@@ -76,15 +77,13 @@ def test_notes_that_cannot_be_moved_are_left_where_they_are_with_a_plain_message
         assert (notes / "notes.txt").read_text(encoding="utf-8") == "ring the careers service"
         assert [path.name for path in tmp_path.iterdir()] == ["notes"]
 
-        monkeypatch.setattr(demo_check, "ROOT", tmp_path)
-        monkeypatch.setattr(demo_check, "check_tests", lambda: (demo_check.OK, "63 passed", ""))
-        monkeypatch.setattr(demo_check, "check_git", lambda: (demo_check.SKIPPED, "not a Git repository", ""))
-        monkeypatch.setattr(demo_check, "check_page", lambda page: (demo_check.OK, "the page is answering", ""))
+        system.setattr(demo_check, "ROOT", tmp_path)
+        system.setattr(demo_check, "check_tests", lambda: (demo_check.OK, "63 passed", ""))
+        system.setattr(demo_check, "check_git", lambda: (demo_check.SKIPPED, "not a Git repository", ""))
+        system.setattr(demo_check, "check_page", lambda page: (demo_check.OK, "the page is answering", ""))
         assert demo_check.main(["--offline", "--reset"]) == 1  # a message and NOT READY, not a Python error
         printed = capsys.readouterr().out
         assert printed.startswith("Reset: 1 of the 1 item in notes could not be moved") and "NOT READY: 2 problems" in printed
-    finally:
-        notes.chmod(stat.S_IRWXU)
 
 
 def test_a_file_called_notes_is_reported_and_never_touched(tmp_path):
@@ -281,7 +280,11 @@ MISPLACED = (
 
 def test_the_package_leaves_out_secrets_study_data_and_what_can_be_made_again(tmp_path):
     root = a_project(tmp_path)
-    os.symlink(tmp_path, root / "shortcut")
+    links = True
+    try:
+        os.symlink(tmp_path, root / "shortcut")
+    except OSError:  # Windows lets only some accounts make a link: then the rest is checked without one
+        links = False
     going_in, left_out = package_submission.plan(root)
     assert sorted(path.relative_to(root).as_posix() for path in going_in) == [
         ".env.example", "README.md", "VERSION", "backend/app/agent.py", "backend/tests/cases.json",
@@ -292,10 +295,10 @@ def test_the_package_leaves_out_secrets_study_data_and_what_can_be_made_again(tm
     assert set(reasons) == {
         ".env", ".env.backup", ".git/", ".venv/", "frontend/node_modules/", "frontend/dist/", "backend/app/__pycache__/",
         "backend/.pytest_cache/", "logs/", "notes/", "notes-before-2027-04-19-093005/", "study/results.csv", "study/public.csv",
-        "study/interviews.csv", "study/notes-P03.md", ".DS_Store", "csy2088-submission-2027-04-01-1200.zip", "shortcut",
-    }
+        "study/interviews.csv", "study/notes-P03.md", ".DS_Store", "csy2088-submission-2027-04-01-1200.zip",
+    } | ({"shortcut"} if links else set())
     assert reasons[".env"] == "it holds your key" and "participants typed" in reasons["logs/"]
-    assert all("one row for each participant" in reasons[name] for name in ("study/results.csv", "study/public.csv", "study/interviews.csv")) and "link" in reasons["shortcut"]
+    assert all("one row for each participant" in reasons[name] for name in ("study/results.csv", "study/public.csv", "study/interviews.csv")) and (not links or "link" in reasons["shortcut"])
 
 
 def test_study_data_and_secrets_saved_in_the_wrong_place_are_left_out_too(tmp_path):
@@ -347,7 +350,7 @@ def test_files_that_look_like_data_and_are_not_the_templates_own_are_listed_to_b
     for name in own:
         put(root / name, f"contents of {name}")
     going_in, _ = package_submission.plan(root)
-    assert package_submission.to_check(going_in, root) == [
+    assert sorted(package_submission.to_check(going_in, root)) == [  # sorted here: Windows lists names without regard to capitals
         "A04.MOV", "P03 notes.md", "consent-forms/P01-consent.pdf", "data/extra.json", "docs/ideas/idea.md", "docs/interviews.docx",
         "docs/our-demo.mp4", "docs/plan.md", "docs/session notes.RTF", "notes.txt", "recordings/A04.m4a", "results.csv",
     ]
